@@ -31,6 +31,19 @@ A Hytale server mod that removes the teleporter limit and lets players control w
 | 🧰 **Built with** | Java 25, Gradle, Hytale server API |
 | 👥 **Who's involved** | @RetroTechCode |
 
+### 💬 Hytale Discord Bridge
+
+![Status: Active](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
+[![Latest release](https://img.shields.io/github/v/release/InformalLounge/hytale-discord-bridge?style=flat-square&label=release)](https://github.com/InformalLounge/hytale-discord-bridge/releases/latest)
+
+A Hytale server mod that links in-game chat with a Discord channel, and through it with other game servers in the same channel, like a Minecraft server running DiscordSRV. Each message shows the server it came from, joins and leaves are shared everywhere, and the channel description can show how many players are online on each server. Nothing from Discord ever runs as a command, and game chat never pings anyone. Built for the Informal Lounge Hytale server and LegacySMP.
+
+| | |
+|---|---|
+| 🔗 **Links** | [Repo](https://github.com/InformalLounge/hytale-discord-bridge) · [Download](https://github.com/InformalLounge/hytale-discord-bridge/releases/latest) · [Our Hytale server](https://informallounge.com/hytale) |
+| 🧰 **Built with** | Java 25, Gradle, Hytale server API, JDA |
+| 👥 **Who's involved** | @RetroTechCode |
+
 <!--
 Copy the block above for each group project.
 Status badges:
