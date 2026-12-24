@@ -44,9 +44,22 @@ A Hytale server mod that links in-game chat with a Discord channel, and through 
 | 🧰 **Built with** | Java 25, Gradle, Hytale server API, JDA |
 | 👥 **Who's involved** | @RetroTechCode |
 
+### 🐉 TemporaryEnd
+
+![Status: Testing](https://img.shields.io/badge/status-testing-orange?style=flat-square)
+
+A Paper plugin that adds a second End to a Minecraft server: a Temporary End that resets on a schedule you choose and comes back with a fresh dragon fight and fresh End cities. Walking into an End portal opens a menu (a chest menu on Java, a form on Bedrock) where players pick the Temporary End or the original End, which is never touched. Built for LegacySMP, where the Temporary End resets every month.
+
+| | |
+|---|---|
+| 🔗 **Links** | [Repo](https://github.com/InformalLounge/temporary-end-dimension) · [LegacySMP](https://www.informallounge.com/legacysmp) |
+| 🧰 **Built with** | Java 25, Maven, Paper API, Floodgate |
+| 👥 **Who's involved** | @RetroTechCode |
+
 <!--
 Copy the block above for each group project.
 Status badges:
+  Testing  → ![Status: Testing](https://img.shields.io/badge/status-testing-orange?style=flat-square)
   Active   → ![Status: Active](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
   On hold  → ![Status: On hold](https://img.shields.io/badge/status-on%20hold-yellow?style=flat-square)
   Finished → ![Status: Finished](https://img.shields.io/badge/status-finished-blue?style=flat-square)
