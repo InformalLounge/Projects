@@ -71,16 +71,16 @@ Status badges:
 
 *Personal projects from our members, listed alphabetically by member.*
 
-### 👤 @username
+### 👤 @CameronFloppy
 
-#### ✨ Project Name
+#### 🤖 Floppy Bot
 
-Short description of what it is and what it does.
+A Twitch bot that lets viewers use custom chat commands and redeem Channel Points to request songs or trigger actions in OBS Studio. Streamers can run it on Windows or macOS, or host it on a server with Docker Compose.
 
 | | |
 |---|---|
-| 🔗 **Links** | [Repo](https://github.com/...) · [Website](https://...) |
-| 🧰 **Built with** | Language, framework, etc. |
+| 🔗 **Links** | [Repo](https://github.com/CameronFloppy/floppy-bot) |
+| 🧰 **Built with** | TypeScript, Node.js, SQLite, WebviewJS |
 
 <!-- Add more projects under your name, or copy the whole @username block to add a new member -->
 
